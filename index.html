@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HAVVK Corporation</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary -blue: #0068b5;
+            --dark-gray: #333;
+            --light-gray: rgb(250, 251, 256);
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            line-height: 1.6;
+        }
+        /* 导航栏样式 */
+        .navbar {
+            color: white;
+            background: transparent;
+            box-shadow: none;
+            backdrop-filter: none;
+            padding: 1rem 5%;
+            margin: 5px auto;
+            border-radius: 1145px;
+            position: fixed;
+            width: 100%;
+            left: 50%;
+            transform: translateX(-50%);
+            top: 0;
+            z-index: 1000;
+            transition: width ease 250ms, background ease 250ms, box-shadow ease 250ms, backdrop-filter ease 250ms, color ease 250ms;
+        }
+        .navbar.is-scrolled {
+            width: 90%;
+            background: color-mix(in srgb, var(--light-gray) 75%, transparent);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            backdrop-filter: blur(8px);
+            color: black;
+        }
+        .nav-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+        }
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark-gray);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        .nav-links a:hover {
+            color: var(--primary-blue);
+        }
+        /* 主视觉区域 */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('https://ts1.tc.mm.bing.net/th/id/OIP-C.qAWPWA1ET7yWRQKfXJrUtgAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3') center/cover;
+            height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            margin-top: 60px;
+        }
+        .hero-content {
+            text-align: center;
+            max-width: 800px;
+            padding: 0 2rem;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+        }
+        /* 产品展示区 */
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 50px;
+            padding: 4rem 5%;
+            background: var(--light-gray);
+            padding-top: 8rem;
+        }
+        .section-title {
+            text-align: center;
+            margin-bottom: 4rem;
+            font-size: 2rem;
+            color: var(--dark-gray);
+            width: 100%;
+        }
+        .product-cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 50px;
+            max-width: 1200px;
+            width: 100%;
+        }
+        .product-card {
+            flex: 1;
+            min-width: 300px;
+            max-width: 400px;
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+        /* 响应式设计 */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .section-title {
+                margin-bottom: 3rem;
+            }
+            .products {
+                padding: 3rem 5%;
+            }
+        }
+        /* 页脚样式 */
+        footer {
+            background: var(--dark-gray);
+            color: white;
+            padding: 3rem 5%;
+        }
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+        }
+        .footer-section h4 {
+            margin-bottom: 1rem;
+            color: var(--primary-blue);
+        }
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    <nav id="navbar" class="navbar">
+        <div class="nav-content">
+            <div class="nav-links">
+                    <a href="#解决方案">解决方案</a>
+                    <a href="#Relink">Relink</a>
+                    <a href="#保险服务">保险服务</a>
+            </div>
+        </div>
+    </nav>
+    
+    <section class="hero">
+        <div class="hero-content">
+            <h1>信息与你无限，Relink重塑未来。</h1>
+            <p>欢迎来到哈夫克。</p>
+            <a href="https://space.bilibili.com/3546676176357474?spm_id_from=333.788.upinfo.head.click">
+               <button style="margin-top: 2rem; padding: 1rem 2rem; background: #0068b5; color: blue; border: none; border-radius: 5px; cursor: pointer;">
+                   访问B站
+                </button>
+            </a>
+        </div>
+    </section>
+
+<section class="products" id="解决方案">
+    <h2 class="section-title">我们的产品</h2>
+    <p>哈夫克集团致力于以科技为核心，推动资源平等型社会。</p>
+    <div class="product-cards">
+        <div class="product-card"><h3>HvK-2防弹衣</h3><p>购买</p></div>
+        <div class="product-card"><h3>HMP特勤防弹衣</h3><p>购买</p></div>
+        <div class="product-card"><h3>突击手防弹背心</h3><p>购买</p></div>
+        <div class="product-card"><h3>MHS战术头盔</h3><p>购买</p></div>
+        <div class="product-card"><h3>H09防暴头盔</h3><p>购买</p></div>
+        <div class="product-card"><h3>突击手战术胸挂</h3><p>购买</p></div>
+    </div>
+
+<section class="OpenCS Community Minecraft Server"id="保险服务">
+    <h2 class="section-title">哈夫克保险服务</h2>
+            <p>欢迎使用哈夫克保险产品。了解产品信息以帮助你获得更好的体验。</p>
+               <a href="https://www.havvk.com/graud">
+                   <button style="margin-top: 2rem; padding: 1rem 2rem; background: #0068b5; color: blue; border: none; border-radius: 6px; cursor: pointer;">
+                       了解详情
+                       </button>
+
+     </section>
+ </section>
+        
+
+     </section>
+ </section>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+           <ul class="footer-links">
+
+              </ul>
+             <ul class="footer-links">
+
+              </ul>
+            </div>
+        </div>
+</section>
+        <p>Copyright©HAVVK.Inc,2026 All rights reserved.</p>
+        <p>部分服务无法在阿萨拉地区(艾瑞斯区)提供。</p>
+    </footer>
+    <script>
+const nav = document.querySelector('#navbar');
+window.addEventListener('scroll', () => {
+    nav.classList.toggle('is-scrolled', window.scrollY > 32);
+}, {passive: true});
+    </script>
+</body>
+</html>
